@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Unity Debugger",
+            "type": "unity",
+            "request": "attach",
+            "userAssemblies": [
+                "${workspaceFolder}/Library/ScriptAssemblies/Assembly-CSharp.dll",
+                "${workspaceFolder}/Library/ScriptAssemblies/Assembly-CSharp-Editor.dll"
+            ]
+        },
+        {
+            "name": "Attach to Unity",
+            "type": "vstuc",
+            "request": "attach"
+        }
+    ]
+}

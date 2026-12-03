@@ -1,0 +1,43 @@
+# Unity gerado (não versionar)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]serSettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+_Recovery/
+
+# IDEs / VS
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.vsconfig
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cópia acidental de projeto dentro do diário (pesada / errada)
+Aprendizado/New Unity Project/
+
+# Árvore realista ~230MB — fica local / Assest Novos (GitHub limita 100MB)
+Assets/Models/Trees/RealisticTrees.fbx
+Assets/Models/Trees/RealisticTrees.fbx.meta
+Realistic+Trees+.fbx
+realistic trees texture/
